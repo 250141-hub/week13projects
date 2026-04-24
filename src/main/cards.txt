@@ -1,0 +1,7 @@
+What is Java?|A programming language
+What is JVM?|Java Virtual Machine
+What is OOP?|Object-Oriented Programming
+What is encapsulation?|Wrapping data and methods together
+What is inheritance?|A mechanism to reuse code from another class
+What is polymorphism?|One interface, multiple implementations
+What is abstraction?|Hiding implementation details
